@@ -1,0 +1,10 @@
+.
+..
+.git
+.vscode
+a.log
+client
+Makefile
+README.md
+server
+ui_electron
